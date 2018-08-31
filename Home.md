@@ -1,7 +1,7 @@
 # Mosaic
 
 ### Welcome to the Mosaic wiki!
-Every Mosaic user who wants to contribute is welcome to join this wiki and write/contribute some documentation, reports, news, comments and announcing events.
+Every Mosaic user who wants to contribute is welcome to join this wiki (as a github collaborator) and write/contribute some documentation, reports, news, comments and announcing events.
 
 # About Mosaic
 
