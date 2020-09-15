@@ -1,100 +1,174 @@
-# Current Blocks (Objects/Abstraction) List
-
-This is the actual Mosaic Blocks list:
+# Current Objects/Nodes List
 
 
-Audio Analysis | Ready | TODO
----------- | ---------- | ----------
-amplitude extractor |  | X
+Audio Analysis | Ready
+---------- | ----------
 audio analyzer | X |
-beat extractor | X |
-bpm extractor |  | X
-centroid extractor |  | X
-dissonance extractor |  | X
+bpm extractor | X |
+centroid extractor | X |
+dissonance extractor | X |
 fft extractor | X |
-hfc extractor |  | X
-inharmonicity extractor |  | X
+hfc extractor | X |
+hpcp extractor | X |
+inharmonicity extractor | X |
 mel bands extractor | X |
-mfcc extractor |  | X
-hpcp extractor |  | X
-onsets extractor |  | X
-pitch extractor |  | X
-roll-off extractor |  | X
-tristimulus extractor |  | X
+mfcc extractor | X |
+onset extractor | X |
+pitch extractor | X |
+power extractor | X |
+rms extractor | X |
+rolloff extractor | X |
+tristimulus extractor | X |
 
-Computer Vision | Ready | TODO
----------- | ---------- | ----------
-ar marker detection |  | ?
+Communications | Ready
+---------- | ----------
+arduino serial | X  |
+key pressed | X  |
+key released | X  |
+midi key | X  |
+midi knob | X  |
+midi pad | X  |
+midi receiver | X  |
+midi sender | X  |
+osc receiver | X  |
+osc sender | X  |
+
+Computer Vision | Ready
+---------- | ----------
 background subtraction | X  |
 chroma key | X  |
+color tracking | X  |
 contour tracking | X  |
-face tracking | | X
-motion detection | | X
-optical flow | | X
-more to come ... | | X
+haar tracking | X |
+motion detection | X |
+optical flow | X |
 
-GUI | Ready | TODO
----------- | ---------- | ----------
+Data | Ready
+---------- | ----------
+bang multiplexer | X  |
+bang to float | X  |
+color palette | X  |
+data to texture | X  |
+file to data | X  |
+float multiplexer | X  |
+floats to vector | X  |
+texture to data | X  |
+vector at | X  |
+vector concat | X  |
+vector extract | X  |
+vector gate | X  |
+vector operator | X  |
+
+GUI | Ready
+---------- | ----------
+2D pad | X |
 bang | X |
 comment | X |
+data viewer | X |
 message | X |
-slider | X |
+player controls | X |
 signal viewer | X |
-timeline | | X
+slider | X |
+sonogram | X |
+timeline | X |
+trigger | X |
+value plotter | X |
 video viewer | X |
-more to come ... | | X
+vu meter | X |
 
-Logic | Ready | TODO
----------- | ---------- | ----------
+Logic | Ready
+---------- | ----------
+boolean operator | X |
+conditional operator | X |
+counter | X |
+delay bang | X |
+delay float | X |
+gate | X |
+inverter | X |
 loadbang | X |
-more to come ... | | X
+spigot | X |
+timed semaphore | X |
 
-Math | Ready | TODO
----------- | ---------- | ----------
+Math | Ready
+---------- | ----------
+1D noise | X |
+clamp | X |
+constant | X |
+cosine generator | X |
+map | X |
 metronome | X |
-simple noise | X |
+operator | X |
 simple random | X |
-more to come ... | | X
+sine generator | X |
+smooth | X |
 
-Scripting | Ready | TODO
----------- | ---------- | ----------
+Scripting | Ready
+---------- | ----------
 bash script | X |
+glsl shader | X |
 lua script | X |
 python script | X |
-shader object | X |
+scheme script | |
 
-Sound | Ready | TODO
----------- | ---------- | ----------
-ADSR envelope | | X
-AHR envelope | | X
-bitcruncher | | X
-bit noise | | X
-chorus | | X
-comb filter | | X
-decimator | | X
-delay | | X
-ducker | | X
-FMoperator | | X
-lfo | | X
-oscillator | | X
-phase filter | | X
-resonant 2 pole filter | | X
-resonant 4 pole filter | | X
-reverb | | X
+
+Sound | Ready
+---------- | ----------
+ADSR envelope | X |
+AHR envelope | X |
+amplifier | X |
+audio exporter | X |
+bit cruncher | X |
+bit noise | X |
+comb filter | X |
+compressor | X |
+crossfader | X |
+data oscillator | X |
+decimator | X |
+delay | X |
+dimension chorus | X |
+high pass | X |
+kick | X |
+lfo | X |
+low pass | X |
+mixer | X |
+note to frequency | X |
+oscillator | X |
+panner | X |
+pd patch | X |
+quad panner | X |
+resonant filter | X |
+reverb | X |
+sample and hold | | X
 saturator | | X
-sequencer | | X
+sequencer | X |
+sidechain compressor | X |
+signal gate | X |
+signal operator | X |
+signal trigger | X |
 soundfile player | X |
-wavetable oscillator | | X
-white noise | | X
-more to come ... | | X
 
-Video | Ready | TODO
----------- | ---------- | ----------
+Texture | Ready
+---------- | ----------
+image exporter | X |
+image loader | X |
 kinect grabber | X |
+pixels to texture | X |
+texture crop | X |
+texture to pixels | X |
+texture transform | X |
+to grayscale texture | X |
+video exporter | X |
+video feedback | X |
+video gate | X |
 video grabber | X |
 video player | X |
-more to come ... | | X
+video receiver | X |
+video sender | X |
+video streaming | X |
+video timedelay | X |
 
-Windowing | Ready | TODO
----------- | ---------- | ----------
+Windowing | Ready
+---------- | ----------
+live patching | X |
 output window | X |
+projection mapping | X |
