@@ -23,7 +23,7 @@ Mosaic is mainly based on two frameworks : OpenFrameworks and ImGui. OpenFramewo
 
 Mosaic is extendable : you can easily add custom objects. While this involves writing and compiling code, requiring some C++ knowledge, we aim to make this process as easy as possible. Thus, Mosaic is flexible and devoted to grow over time. For example, any Openframeworks project can be easily ported to Mosaic Objects, exposing them to the live-patching environment. This way, working with OF becomes way more modular, and you can make run-time adjustments. Possibilities are endless. Once created, plugins can either be statically compiled into Mosaic, or if you wish, there's also support for dynamically loading them, making it easy to share and distribute your objects with others.
 
-Mosaic development team is composed by Emanuele Mazza, Daan de Lange and Maria José Martínez de Pisón
+Mosaic development team is composed by [Emanuele Mazza](https://github.com/d3cod3), [Daan de Lange](https://github.com/Daandelange) and Maria José Martínez de Pisón
 
 # Documentation and resources
 
