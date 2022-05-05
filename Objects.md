@@ -152,8 +152,10 @@ Texture | Ready
 image exporter | X |
 image loader | X |
 kinect grabber | X |
+lossy JPEG compression | - |
 pixels to texture | X |
 texture crop | X |
+texture information | - |
 texture to pixels | X |
 texture transform | X |
 to grayscale texture | X |
