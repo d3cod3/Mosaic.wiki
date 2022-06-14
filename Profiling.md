@@ -28,6 +28,9 @@ The Tracy profiler is hard to compile on OSX, because it needs a quite modern co
 Everything is almost ready, but you need to add a profiling build configuration to your build settings, so that Mosaic acts as a Tracy client.  
 *Note:* This may be either on the same or on another computer and/or operating system.
 
+### Profiled platform choice
+The platform being profiled will allow more or less data depending on its capabilities. Also, the performance hit on Osx is said to be larger then the other platforms, while still being useable.  See section `2.1.6` and `3.0` in the Tracy readme for more details.
+
 ### Qt-creator
 1. Open Mosaic in Qt Creator, in the "Projects" section, select `Release`, then `Add > Clone Selected` and name it **exactly** `Profiling`.
 2. Change `Release` to `Profiling` in all fields below. (`Build Directory`, `Configuration Name`, `Build Steps`, `Clean Steps`)
@@ -36,8 +39,25 @@ Everything is almost ready, but you need to add a profiling build configuration 
 ### Makefiles
 Compile Mosaic with `-DTRACY_ENABLE -DTRACY_ONLY_IPV4 -DMOSAIC_ENABLE_PROFILING `. See [the current version of these lines](https://github.com/d3cod3/Mosaic/blob/60b4a448b53976e80241bf128aff593af8f032e8/Mosaic.qbs#L66-L68) as a reference.
 
+- - - -
+
+## Optimize for profiling
+Refer to section `2.2` of the Tracy readme for optimising the profiler results.
+
+- - - -
+
 ## Run
 Start the profiler, enter Mosaic's local IP address and connect. As soon as you launch Mosaic, it should start profiling.
+The network port used is `8086` by default (see `2.1.7`).
 
-# Screenshot
+## Screenshot
 [Todo]
+
+- - - -
+
+## Profiled features that are supported in Mosaic
+- Scoped Zones (all platforms)
+- CPU Load (all platforms)
+- Memory allocations
+- Mutex Locks (not yet)
+- OpenGL Zones (windows+linux, not yet)
