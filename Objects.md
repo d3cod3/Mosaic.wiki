@@ -134,8 +134,10 @@ mixer | X |
 note to frequency | X |
 oscillator | X |
 panner | X |
+parametric EQ | | X
 pd patch | X |
 quad panner | X |
+quantizer | | X
 resonant filter | X |
 reverb | X |
 sample and hold | | X
@@ -155,7 +157,7 @@ kinect grabber | X |
 lossy JPEG compression | - |
 pixels to texture | X |
 texture crop | X |
-texture information | - |
+texture information | x |
 texture to pixels | X |
 texture transform | X |
 to grayscale texture | X |
