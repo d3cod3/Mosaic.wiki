@@ -45,19 +45,21 @@ optical flow | X |
 
 Data | Ready
 ---------- | ----------
-bang multiplexer | X  |
-bang to float | X  |
-color palette | X  |
-data to texture | X  |
+bang multiplexer | X |
+bang to float | X |
+color palette | X |
+data to texture | X |
 file to data | X  |
-float multiplexer | X  |
-floats to vector | X  |
-texture to data | X  |
+float multiplexer | X |
+floats to vector | X |
+receiver | X |
+sender | X |
+texture to data | X |
 vector at | X  |
-vector concat | X  |
-vector extract | X  |
+vector concat | X |
+vector extract | X |
 vector gate | X  |
-vector operator | X  |
+vector operator | X |
 
 GUI | Ready
 ---------- | ----------
@@ -107,7 +109,6 @@ Scripting | Ready
 bash script | X |
 glsl shader | X |
 lua script | X |
-python script | X |
 scheme script | |
 
 
